@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    const a = 10, b = 20;
+    const obj = {a:a, b:b};
+    
+    //  구조 분해 할당
+    const obj2 = {a, b};
+
+    const obj3 = {c:10, d:20};
+    const {c,d} = obj3;
+
+    // 함수가 객체를 리턴할 때 바로 구조 분해 할당
+    function getInfo() {
+      return {irum:'홍길동', nai:20, money:100};
+    }
+
+    const {irum, nai, money} = getInfo();
+
+    // 함수를 호출할 때도 사용가능
+    const x=10, y=20;
+
+    function sum({x, y, z=100}) {
+      console.log(x, y, z);
+    }
+
+    sum({x, y});
+  </script>
+</body>
+</html>
